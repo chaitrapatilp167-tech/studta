@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal Login | Meridian Overseas Education</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .login-form-card {
+    max-width: 580px !important;
+    padding: 56px 48px !important;
+  }
+
+  @media (max-width: 600px) {
+    .login-wrapper {
+      min-height: 100dvh !important;
+      align-items: flex-start !important;
+      padding: 12px 6px !important;
+      background-attachment: scroll !important;
+      box-sizing: border-box;
+    }
+    .login-form-card {
+      box-sizing: border-box;
+      width: 100% !important;
+      max-width: 560px !important;
+      margin: 0 auto;
+      padding: 46px 30px !important;
+      border-radius: 18px !important;
+    }
+    .login-form-card .brand img { height: 42px !important; }
+    .login-form-card h2 { font-size: 1.65rem !important; margin-bottom: 20px !important; }
+    .role-selector-tabs button { min-height: 44px; font-size: 13px !important; }
+    .social-login-grid button { min-height: 46px; font-size: 14px !important; }
+    .login-divider { font-size: 12px !important; }
+    .login-form-card label { font-size: 14px !important; }
+    .login-form-card input { box-sizing: border-box; min-height: 50px; font-size: 16px !important; }
+    .login-options { font-size: 14px !important; }
+    .login-form-card .btn { min-height: 52px; font-size: 15px !important; }
+    .login-form-card > p { font-size: 14px !important; }
+    .login-options { gap: 12px; align-items: flex-start !important; flex-wrap: wrap; }
+  }
+
+  @media (max-width: 360px) {
+    .login-wrapper { padding: 16px 12px !important; }
+    .login-form-card { padding: 26px 16px !important; }
+    .social-login-grid { grid-template-columns: 1fr !important; }
+    .role-selector-tabs { gap: 4px !important; }
+    .role-selector-tabs button { font-size: 11px !important; }
+  }
+</style>
+</head>
+<body>
+  <!-- ===== PAGE LOADER ===== -->
+  <div id="page-loader">
+    <div class="loader-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loader-inner">
+      <div class="loader-brand">Stack<span>ly</span></div>
+      <div class="loader-tagline">Study Abroad · Excellence</div>
+      <div class="loader-spinner"><div class="loader-dot"></div></div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <div class="loader-status">Loading your portal...</div>
+    </div>
+  </div>
+  <!-- ===== /PAGE LOADER ===== -->
+
+<div class="login-wrapper" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px 20px; background: linear-gradient(135deg, rgba(9, 14, 23, 0.82) 0%, rgba(22, 33, 62, 0.78) 100%), url('images/login_bg.webp') center/cover no-repeat fixed;">
+  <div class="login-form-card" style="max-width: 460px; width: 100%; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(16px); border-radius: 16px; padding: 40px 32px; box-shadow: 0 20px 50px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.4); position: relative;">
+    <!-- Back Button Symbol -->
+    <a href="index.html" title="Back to Home" style="position: absolute; top: 18px; left: 20px; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: var(--paper-dim); border: 1px solid var(--line); color: var(--navy); font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.2s ease;">←</a>
+
+    <div style="margin-bottom: 24px; text-align: center;">
+      <a href="index.html" class="brand" style="margin: 0 auto 16px; display: inline-block;"><img src="stackly_yellow.webp" alt="Stackly Logo"></a>
+    </div>
+    <h2 id="login-title-heading" style="text-align: center; color: var(--navy); font-size: 1.6rem; font-weight: 700; margin-bottom: 20px;">Student Portal Login</h2>
+    <!-- Role Selector Tabs -->
+    <div class="role-selector-tabs" style="display: flex; gap: 6px; margin-bottom: 22px; background: var(--paper-dim); padding: 4px; border-radius: var(--radius); border: 1px solid var(--line);">
+      <button type="button" class="role-tab active" onclick="selectRole(this, 'student')" style="flex: 1; padding: 8px 4px; font-size: 12px; font-weight: 700; border: none; border-radius: 4px; background: var(--white); color: var(--navy); cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">Student</button>
+      <button type="button" class="role-tab" onclick="selectRole(this, 'partner')" style="flex: 1; padding: 8px 4px; font-size: 12px; font-weight: 600; border: none; border-radius: 4px; background: transparent; color: var(--muted); cursor: pointer;">University Partner</button>
+    </div>
+
+    <!-- Social Sign On -->
+    <div class="social-login-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
+      <button type="button" class="social-btn" onclick="window.location.href='404.html'" style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); cursor: pointer; font-size: 13px; font-weight: 600;">
+        <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#EA4335" d="M12.24 10.285V14.4h6.887c-.648 2.41-2.519 4.114-5.136 4.114A5.69 5.69 0 0 1 8.3 12.825a5.69 5.69 0 0 1 5.69-5.69c2.473 0 4.417 1.488 5.344 3.518l3.668-2.855C21.036 4.6 17.848 2.85 14 2.85 8.163 2.85 3.45 7.563 3.45 13.4s4.713 10.55 10.55 10.55c5.787 0 10.56-4.148 10.56-10.55 0-.745-.078-1.442-.22-2.115H12.24Z"/></svg>
+        Google
+      </button>
+      <button type="button" class="social-btn" onclick="window.location.href='404.html'" style="display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); cursor: pointer; font-size: 13px; font-weight: 600;">
+        <svg width="16" height="16" viewBox="0 0 23 23"><path fill="#00a4ef" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#f25022" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>
+        Microsoft
+      </button>
+    </div>
+
+    <div class="login-divider" style="text-align: center; color: var(--muted); font-size: 12px; margin-bottom: 20px; position: relative;">Or log in with email</div>
+
+    <!-- Credential Form -->
+    <form id="login-form" onsubmit="handleLoginSubmit(event)">
+      <div class="field" style="margin-bottom: 14px;">
+        <label for="login-email" style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px;">Email Address</label>
+        <input type="email" id="login-email" placeholder="you@example.com" required style="width: 100%; padding: 11px 14px; border: 1px solid var(--line); border-radius: var(--radius); font-size: 14px;">
+      </div>
+      <div class="field" style="margin-bottom: 16px;">
+        <label for="login-password" style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px;">Password</label>
+        <input type="password" id="login-password" placeholder="••••••••" required style="width: 100%; padding: 11px 14px; border: 1px solid var(--line); border-radius: var(--radius); font-size: 14px;">
+      </div>
+      
+      <div class="login-options" style="display: flex; justify-content: space-between; align-items: center; font-size: 13px;">
+        <label style="display: flex; align-items: center; gap: 6px; cursor: pointer;">
+          <input type="checkbox" style="width: auto;"> Remember me
+        </label>
+        <a href="404.html" style="color: var(--teal); font-weight: 600;">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn btn-gold" style="width: 100%; border: none; margin-top: 24px; padding: 14px; font-weight: 700; border-radius: 8px; cursor: pointer;">Login to Portal</button>
+    </form>
+    
+    <p style="font-size: 13px; text-align: center; margin-top: 24px; margin-bottom: 0; color: var(--ink);">
+      New applicant? <a href="book.html" style="color: var(--teal); font-weight: 600;">Book a consultation</a>
+    </p>
+  </div>
+</div>
+<script>
+var activeRole = 'student';
+
+function showError(input, msg) {
+  var err = input.parentElement.querySelector('.field-error-msg');
+  if (!err) {
+    err = document.createElement('span');
+    err.className = 'field-error-msg';
+    err.style.color = '#E11D48';
+    err.style.fontSize = '11.5px';
+    err.style.fontWeight = '600';
+    err.style.display = 'block';
+    err.style.marginTop = '4px';
+    input.parentElement.appendChild(err);
+  }
+  err.textContent = msg;
+  input.style.borderColor = '#E11D48';
+}
+
+function clearError(input) {
+  var err = input.parentElement.querySelector('.field-error-msg');
+  if (err) err.remove();
+  input.style.borderColor = 'var(--line)';
+}
+
+function handleLoginSubmit(e) {
+  e.preventDefault();
+  var emailInput = document.getElementById('login-email');
+  var passInput = document.getElementById('login-password');
+  var isValid = true;
+
+  // Validate Email Field (Rejects john@.com format)
+  var emailVal = emailInput.value.trim();
+  var emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+  if (!emailVal) {
+    showError(emailInput, 'Please enter your email address.');
+    isValid = false;
+  } else if (!emailPattern.test(emailVal) || emailVal.includes('@.')) {
+    showError(emailInput, 'Please enter a valid email address.');
+    isValid = false;
+  } else {
+    clearError(emailInput);
+  }
+
+  // Validate Password Field (Min 8 chars, 1 uppercase, 1 lowercase, 1 digit, 1 special char)
+  var passVal = passInput.value;
+  var passPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#^()_+\-=\[\]{};':"\\|,.<>\/?]).{8,}$/;
+  if (!passVal) {
+    showError(passInput, 'Please enter your password.');
+    isValid = false;
+  } else if (!passPattern.test(passVal)) {
+    showError(passInput, 'Password must be at least 8 characters with 1 uppercase, 1 lowercase, 1 number & 1 special character.');
+    isValid = false;
+  } else {
+    clearError(passInput);
+  }
+
+  if (!isValid) return false;
+
+  localStorage.setItem('userEmail', emailVal);
+  localStorage.setItem('userRole', activeRole);
+  window.location.href = 'dashboard.html';
+}
+function selectRole(btn, roleKey) {
+  document.querySelectorAll('.role-tab').forEach(b => {
+    b.classList.remove('active');
+    b.style.background = 'transparent';
+    b.style.color = 'var(--muted)';
+    b.style.fontWeight = '600';
+    b.style.boxShadow = 'none';
+  });
+  btn.classList.add('active');
+  btn.style.background = 'var(--white)';
+  btn.style.color = 'var(--navy)';
+  btn.style.fontWeight = '700';
+  btn.style.boxShadow = '0 2px 4px rgba(0,0,0,0.05)';
+
+  activeRole = roleKey;
+  var heading = document.getElementById('login-title-heading');
+  if (heading) {
+    if (roleKey === 'student') heading.textContent = 'Student Portal Login';
+    else if (roleKey === 'counselor') heading.textContent = 'Counselor Desk Login';
+    else if (roleKey === 'partner') heading.textContent = 'University Partner Portal Login';
+  }
+}
+</script>
+<script>
+(function(){
+  var loader = document.getElementById('page-loader');
+  if (!loader) return;
+  var msgs = ['Loading your portal...','Preparing content...','Almost there...','Welcome to Stackly!'];
+  var status = loader.querySelector('.loader-status');
+  var i = 0;
+  var msgInterval = setInterval(function(){
+    i = (i+1) % msgs.length;
+    if (status) status.textContent = msgs[i];
+  }, 600);
+  function hide() {
+    clearInterval(msgInterval);
+    if (status) status.textContent = 'Welcome to Stackly!';
+    setTimeout(function(){
+      loader.classList.add('loader-hidden');
+      setTimeout(function(){ loader.style.display='none'; }, 700);
+    }, 200);
+  }
+  setTimeout(hide, 3000);
+})();
+</script>
+</body>
+</html>

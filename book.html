@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Free Counselling | Meridian Overseas Education</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: linear-gradient(135deg, rgba(9, 14, 23, 0.88) 0%, rgba(22, 33, 62, 0.85) 100%), url('images/counselling_session.webp') center/cover no-repeat fixed; min-height: 100vh;">
+  <!-- ===== PAGE LOADER ===== -->
+  <div id="page-loader">
+    <div class="loader-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loader-inner">
+      <div class="loader-brand">Stack<span>ely</span></div>
+      <div class="loader-tagline">Study Abroad · Excellence</div>
+      <div class="loader-spinner"><div class="loader-dot"></div></div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <div class="loader-status">Loading your portal...</div>
+    </div>
+  </div>
+  <!-- ===== /PAGE LOADER ===== -->
+
+<section style="padding: 60px 0; display: flex; align-items: center; min-height: 100vh;">
+  <div class="container" style="max-width: 800px;">
+    <div class="reveal" style="background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 48px; box-shadow: var(--shadow-card); position: relative;">
+      <!-- Back Button Symbol -->
+      <a href="index.html" title="Back to Home" style="position: absolute; top: 20px; left: 24px; display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--paper-dim); border: 1px solid var(--line); color: var(--navy); font-size: 16px; font-weight: 700; text-decoration: none; transition: all 0.2s ease;">←</a>
+
+      <div style="text-align: center; margin-bottom: 28px;">
+        <!-- Stackly Logo Inside Card Box -->
+        <div style="margin-bottom: 20px;">
+          <a href="index.html" class="brand" style="display: inline-block;"><img src="stackly_yellow.webp" alt="Stackly Logo" style="height: 52px; width: auto; margin: 0 auto;"></a>
+        </div>
+        <div class="stamp-eyebrow" style="transform: none; margin: 0 auto 14px auto; display: inline-flex;">Fall 2026 Admissions Intake</div>
+        <h2>Academic evaluation &amp; counselor routing</h2>
+        <p style="margin-bottom: 0; max-width: 620px; margin-left: auto; margin-right: auto;">Provide your academic milestones, target country, and preferred specialist. Upload your transcripts to enable a direct eligibility check against partner institution criteria.</p>
+      </div>  
+        <form data-form>
+          <div class="form-grid">
+            <div class="field"><label for="book-name">Full Name</label><input id="book-name" type="text" placeholder="Your name" required></div>
+            <div class="field"><label for="book-phone">Phone Number</label><input id="book-phone" type="tel" placeholder="+91 98765 43210" required></div>
+            <div class="field"><label for="book-email">Email Address</label><input id="book-email" type="email" placeholder="you@email.com" required></div>
+            
+            <div class="field">
+              <label for="book-destination">Preferred Destination</label>
+              <select id="book-destination">
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Canada</option>
+                <option>Australia</option>
+                <option>Germany</option>
+                <option>Ireland</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+
+            <!-- Counselor Selector -->
+            <div class="field full">
+              <label>Select Preferred Counselor</label>
+              <div class="counselor-select-grid">
+                <div class="counselor-select-card selected" onclick="selectCounselor(this)">
+                  <img src="images/team/counsellor_priya.webp" alt="Priya Ramesh">
+                  <h4>Priya Ramesh</h4>
+                  <span>UK &amp; Ireland</span>
+                </div>
+                <div class="counselor-select-card" onclick="selectCounselor(this)">
+                  <img src="images/team/counsellor_suresh.webp" alt="Suresh Kannan">
+                  <h4>Suresh Kannan</h4>
+                  <span>US &amp; Canada</span>
+                </div>
+                <div class="counselor-select-card" onclick="selectCounselor(this)">
+                  <img src="images/team/counsellor_divya.webp" alt="Divya Menon">
+                  <h4>Divya Menon</h4>
+                  <span>Visa Desk</span>
+                </div>
+                <div class="counselor-select-card" onclick="selectCounselor(this)">
+                  <img src="images/team/counsellor_arun.webp" alt="Arun Vijay">
+                  <h4>Arun Vijay</h4>
+                  <span>Scholarships</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field full">
+              <label for="book-course">Course / Level of Study</label>
+              <select id="book-course">
+                <option>Postgraduate (Master's / MBA / MSc)</option>
+                <option>Undergraduate (Bachelor's / BSc / BA)</option>
+                <option>Doctorate / PhD (Research degree)</option>
+                <option>Post-Graduate Diploma (PG Diploma)</option>
+                <option>Foundation / English Pathway Program</option>
+              </select>
+            </div>
+            <div class="field full"><label for="book-msg">Brief Academic Background</label><textarea id="book-msg" rows="3" placeholder="SOP drafts, current GPA, IELTS scores, or work experience detail"></textarea></div>
+            <div class="field full">
+              <label for="book-file">Upload Transcript / CV (Optional)</label>
+              <input id="book-file" type="file" style="padding: 10px; border: 1.5px dashed var(--line); border-radius: var(--radius); background: var(--paper-dim);">
+              <p class="form-note" style="margin-top: 4px;">Supported formats: PDF, DOCX, JPEG. Max file size: 10MB.</p>
+            </div>
+          </div>
+          
+          <div style="text-align: center; margin-top: 24px;">
+            <button type="submit" class="btn btn-gold" style="width: 100%; max-width: 420px; border: none; cursor: pointer; padding: 14px; font-weight: 700; border-radius: 8px;">Confirm Consultation Booking</button>
+            <p class="form-note" style="margin-top: 10px; margin-bottom: 20px;">Your session includes profile evaluation, financial check, and shortlist planning.</p>
+            
+            <p style="font-size: 13.5px; margin: 16px 0 0 0; color: var(--ink); border-top: 1px dashed var(--line); padding-top: 16px;">
+              Already registered or have an account? <a href="login.html" style="color: var(--teal); font-weight: 700; text-decoration: underline;">Log in here</a>
+            </p>
+          </div>
+        </form>
+        <div class="form-success">Thanks! Your booking request has been confirmed. Your selected counselor will reach out to you within one working day.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<button class="to-top" aria-label="Back to top">↑</button>
+<script src="js/script.js"></script>
+<script>
+function selectCounselor(card) {
+  document.querySelectorAll('.counselor-select-card').forEach(c => c.classList.remove('selected'));
+  card.classList.add('selected');
+}
+</script>
+<script>
+(function(){
+  var loader = document.getElementById('page-loader');
+  if (!loader) return;
+  var msgs = ['Loading your portal...','Preparing content...','Almost there...','Welcome to Stackly!'];
+  var status = loader.querySelector('.loader-status');
+  var i = 0;
+  var msgInterval = setInterval(function(){
+    i = (i+1) % msgs.length;
+    if (status) status.textContent = msgs[i];
+  }, 600);
+  function hide() {
+    clearInterval(msgInterval);
+    if (status) status.textContent = 'Welcome to Stackly!';
+    setTimeout(function(){
+      loader.classList.add('loader-hidden');
+      setTimeout(function(){ loader.style.display='none'; }, 700);
+    }, 200);
+  }
+  setTimeout(hide, 3000);
+})();
+</script>
+</body>
+</html>
+
+

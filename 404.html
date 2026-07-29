@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | Stackly</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, rgba(11, 18, 32, 0.92) 0%, rgba(11, 18, 32, 0.85) 100%), url('images/404_bg.webp') no-repeat center center/cover;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .bg-orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.18; animation: floatOrb 8s ease-in-out infinite alternate; }
+    .bg-orb-1 { width: 500px; height: 500px; background: #2563EB; top: -100px; left: -100px; animation-delay: 0s; }
+    .bg-orb-2 { width: 400px; height: 400px; background: #0D9488; bottom: -80px; right: -80px; animation-delay: 2s; }
+    .bg-orb-3 { width: 300px; height: 300px; background: #C9A227; top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: 4s; }
+    @keyframes floatOrb { from { transform: translate(0,0) scale(1); } to { transform: translate(20px,-20px) scale(1.05); } }
+    body::before { content:''; position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px); background-size:32px 32px; pointer-events:none; }
+    .page-wrap { position:relative; z-index:10; text-align:center; padding:40px 24px; max-width:600px; }
+    .brand-tag { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:999px; padding:6px 16px; margin-bottom:40px; font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; color:rgba(255,255,255,0.6); text-transform:uppercase; letter-spacing:0.08em; }
+    .brand-tag span { color:#FFDC00; }
+    .error-number { font-size:clamp(100px,20vw,160px); font-weight:900; line-height:1; background:linear-gradient(135deg,#FFDC00 0%,#C9A227 40%,rgba(255,220,0,0.3) 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; letter-spacing:-8px; margin-bottom:8px; display:inline-block; animation:glowPulse 3s ease-in-out infinite; }
+    @keyframes glowPulse { 0%,100%{filter:drop-shadow(0 0 20px rgba(255,220,0,0.3));} 50%{filter:drop-shadow(0 0 50px rgba(255,220,0,0.6));} }
+    .error-divider { width:60px; height:3px; background:linear-gradient(90deg,#FFDC00,#0D9488); border-radius:999px; margin:20px auto 28px; }
+    .error-title { font-size:1.8rem; font-weight:800; color:#FFFFFF; margin-bottom:14px; letter-spacing:-0.5px; }
+    .error-desc { font-size:15px; color:rgba(255,255,255,0.55); line-height:1.7; margin-bottom:40px; }
+    .error-desc strong { color:rgba(255,255,255,0.8); }
+    .btn-group { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:14px 28px; background:#FFDC00; color:#0B1220; font-weight:800; font-size:14px; border:none; border-radius:10px; cursor:pointer; text-decoration:none; transition:all 0.2s ease; box-shadow:0 4px 20px rgba(255,220,0,0.3); }
+    .btn-primary:hover { background:#FFE94D; transform:translateY(-2px); box-shadow:0 8px 28px rgba(255,220,0,0.45); }
+    .btn-secondary { display:inline-flex; align-items:center; gap:8px; padding:14px 28px; background:rgba(255,255,255,0.07); color:rgba(255,255,255,0.85); font-weight:700; font-size:14px; border:1px solid rgba(255,255,255,0.15); border-radius:10px; cursor:pointer; text-decoration:none; transition:all 0.2s ease; }
+    .btn-secondary:hover { background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.3); transform:translateY(-2px); }
+  </style>
+</head>
+<body>
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+  <div class="bg-orb bg-orb-3"></div>
+  <div class="page-wrap">
+    <div class="error-number">404</div>
+    <div class="error-divider"></div>
+    <h1 class="error-title">Page Not Found</h1>
+    <p class="error-desc">
+      The page you're looking for doesn't exist or has been moved.<br>
+      <strong>Your application dossier and documents are safe.</strong>
+    </p>
+    <div class="btn-group">
+      <button onclick="window.history.back()" class="btn-primary" style="font-family: inherit;">← Go Back</button>
+      <a href="index.html" class="btn-secondary">🌐 Go to Homepage</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Transcripts & Documents | Meridian Overseas Education</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body { background: var(--paper-dim); color: var(--ink); }
+  .dash-header { background: var(--navy); color: var(--paper); padding: 16px 0; border-bottom: 1px solid rgba(246,242,231,0.1); }
+  .dash-nav-row { display: flex; align-items: center; justify-content: space-between; }
+  .upload-box { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; margin-bottom: 24px; box-shadow: var(--shadow-card); }
+  .dropzone { border: 2px dashed var(--teal); border-radius: var(--radius); padding: 32px; text-align: center; background: rgba(47,111,107,0.04); cursor: pointer; transition: background .2s var(--ease); }
+  .dropzone:hover { background: rgba(47,111,107,0.08); }
+</style>
+</head>
+<body>
+  <!-- ===== PAGE LOADER ===== -->
+  <div id="page-loader">
+    <div class="loader-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loader-inner">
+      <div class="loader-brand">Stack<span>ly</span></div>
+      <div class="loader-tagline">Study Abroad · Excellence</div>
+      <div class="loader-spinner"><div class="loader-dot"></div></div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <div class="loader-status">Loading your portal...</div>
+    </div>
+  </div>
+  <!-- ===== /PAGE LOADER ===== -->
+
+<!-- Header Navbar -->
+<header class="dash-header">
+  <div class="container dash-nav-row">
+    <a href="index.html" class="brand" style="color:var(--paper)">
+      <img src="stackly_yellow.webp" alt="Stackly Logo">
+    </a>
+    
+    <div style="display: flex; gap: 12px; align-items: center;">
+      <a href="dashboard.html" class="btn btn-gold" style="padding: 8px 16px; font-size: 13px;">Back to Dashboard</a>
+      <a href="login.html" class="btn btn-outline on-dark" style="padding: 8px 16px; font-size: 13px;">Logout</a>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding-top: 40px; padding-bottom: 80px; max-width: 900px;">
+  <div class="stamp-eyebrow" style="transform: none; margin-bottom: 12px;">Document Verification Portal</div>
+  <h1 style="font-size: 2.2rem; color: var(--navy); margin-bottom: 8px;">Upload Academic Transcripts &amp; Dossiers</h1>
+  <p style="color: var(--muted); font-size: 15px; margin-bottom: 32px;">Securely transmit academic marksheets, passport scans, SOP drafts, and bank solvency certificates to your Meridian counselor.</p>
+
+  <!-- Upload Section 1: Transcripts -->
+  <div class="upload-box">
+    <h3 style="font-size: 1.25rem; color: var(--navy); margin-bottom: 6px;">1. Academic Transcripts (Undergraduate / High School)</h3>
+    <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 20px;">Upload consolidated marksheets or semester-wise transcripts (PDF or JPEG format, Max 15MB).</p>
+    
+    <label for="transcript-input" class="dropzone" style="display: block;">
+      <div style="font-size: 32px; margin-bottom: 8px;">📄</div>
+      <strong style="color: var(--navy); display: block; font-size: 15px;">Click to Browse or Drag Transcripts Here</strong>
+      <span style="font-size: 12px; color: var(--muted);">Supported formats: PDF, PNG, JPG, DOCX</span>
+    </label>
+    <input type="file" id="transcript-input" style="display: none;" onchange="alert('Transcripts uploaded successfully! Document sent for Meridian pre-audit.')">
+  </div>
+
+  <!-- Upload Section 2: Statement of Purpose -->
+  <div class="upload-box">
+    <h3 style="font-size: 1.25rem; color: var(--navy); margin-bottom: 6px;">2. Statement of Purpose (SOP) &amp; Resume / CV</h3>
+    <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 20px;">Upload your SOP draft for proofreading and structural edits by Suresh Kannan.</p>
+    
+    <label for="sop-input" class="dropzone" style="display: block;">
+      <div style="font-size: 32px; margin-bottom: 8px;">✍️</div>
+      <strong style="color: var(--navy); display: block; font-size: 15px;">Click to Upload SOP / CV Draft</strong>
+      <span style="font-size: 12px; color: var(--muted);">Supported formats: DOCX, PDF</span>
+    </label>
+    <input type="file" id="sop-input" style="display: none;" onchange="alert('SOP Draft uploaded! Assigned counselor notified.')">
+  </div>
+
+  <!-- Upload Section 3: Passport & Solvency -->
+  <div class="upload-box">
+    <h3 style="font-size: 1.25rem; color: var(--navy); margin-bottom: 6px;">3. Passport Copy &amp; Bank Solvency Affidavit</h3>
+    <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 20px;">Upload passport front &amp; back pages alongside liquid fund solvency letters for visa eligibility audits.</p>
+    
+    <label for="passport-input" class="dropzone" style="display: block;">
+      <div style="font-size: 32px; margin-bottom: 8px;">🛂</div>
+      <strong style="color: var(--navy); display: block; font-size: 15px;">Click to Upload Passport &amp; Bank Solvency Files</strong>
+      <span style="font-size: 12px; color: var(--muted);">Supported formats: PDF, JPEG</span>
+    </label>
+    <input type="file" id="passport-input" style="display: none;" onchange="alert('Passport & Bank Solvency documents uploaded successfully!')">
+  </div>
+
+  <!-- Verification History Log -->
+  <div class="upload-box">
+    <h3 style="font-size: 1.2rem; color: var(--navy); margin-bottom: 16px;">Uploaded Document Verification History</h3>
+    
+    <div style="border-top: 1px solid var(--line);">
+      <div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed var(--line); font-size: 13.5px;">
+        <div><strong>B.Tech Consolidated Marksheet</strong><br><span style="font-size: 11px; color: var(--muted);">Uploaded Jan 10, 2026</span></div>
+        <span style="color: var(--teal); font-weight: 700;">Verified ✓</span>
+      </div>
+      <div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed var(--line); font-size: 13.5px;">
+        <div><strong>Passport Front Page (Expiry Nov 2030)</strong><br><span style="font-size: 11px; color: var(--muted);">Uploaded Jan 12, 2026</span></div>
+        <span style="color: var(--teal); font-weight: 700;">Verified ✓</span>
+      </div>
+      <div style="display: flex; justify-content: space-between; padding: 12px 0; font-size: 13.5px;">
+        <div><strong>SOP Draft v3 (US Universities)</strong><br><span style="font-size: 11px; color: var(--muted);">Uploaded Jan 15, 2026</span></div>
+        <span style="color: #8a6d1b; font-weight: 700;">Audit In Progress ⏳</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+(function(){
+  var loader = document.getElementById('page-loader');
+  if (!loader) return;
+  var msgs = ['Loading your portal...','Preparing content...','Almost there...','Welcome to Stackly!'];
+  var status = loader.querySelector('.loader-status');
+  var i = 0;
+  var msgInterval = setInterval(function(){
+    i = (i+1) % msgs.length;
+    if (status) status.textContent = msgs[i];
+  }, 600);
+  function hide() {
+    clearInterval(msgInterval);
+    if (status) status.textContent = 'Welcome to Stackly!';
+    setTimeout(function(){
+      loader.classList.add('loader-hidden');
+      setTimeout(function(){ loader.style.display='none'; }, 700);
+    }, 200);
+  }
+  setTimeout(hide, 3000);
+})();
+</script>
+</body>
+</html>
+
+
+

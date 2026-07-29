@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My University Applications | Meridian Overseas Education</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body { background: var(--paper-dim); color: var(--ink); }
+  .dash-header { background: var(--navy); color: var(--paper); padding: 16px 0; border-bottom: 1px solid rgba(246,242,231,0.1); }
+  .dash-nav-row { display: flex; align-items: center; justify-content: space-between; }
+  .app-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; margin-bottom: 24px; box-shadow: var(--shadow-card); }
+  .app-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
+  .status-badge { display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-family: var(--font-mono); text-transform: uppercase; }
+  .status-badge.accepted { background: rgba(47,111,107,0.15); color: var(--teal); }
+  .status-badge.review { background: rgba(201,162,39,0.15); color: #8a6d1b; }
+  .status-badge.pending { background: rgba(11,18,32,0.08); color: var(--muted); }
+  
+  .timeline-mini { margin-top: 16px; border-top: 1px dashed var(--line); padding-top: 16px; display: flex; justify-content: space-between; }
+  .timeline-mini-step { font-size: 12px; color: var(--muted); }
+  .timeline-mini-step strong { display: block; color: var(--navy); font-size: 13px; }
+</style>
+</head>
+<body>
+  <!-- ===== PAGE LOADER ===== -->
+  <div id="page-loader">
+    <div class="loader-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loader-inner">
+      <div class="loader-brand">Stack<span>ly</span></div>
+      <div class="loader-tagline">Study Abroad · Excellence</div>
+      <div class="loader-spinner"><div class="loader-dot"></div></div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <div class="loader-status">Loading your portal...</div>
+    </div>
+  </div>
+  <!-- ===== /PAGE LOADER ===== -->
+
+<!-- Header Navbar -->
+<header class="dash-header">
+  <div class="container dash-nav-row">
+    <a href="index.html" class="brand" style="color:var(--paper)">
+      <img src="stackly_yellow.webp" alt="Stackly Logo">
+    </a>
+    
+    <div style="display: flex; gap: 12px; align-items: center;">
+      <a href="dashboard.html" class="btn btn-gold" style="padding: 8px 16px; font-size: 13px;">Back to Dashboard</a>
+      <a href="login.html" class="btn btn-outline on-dark" style="padding: 8px 16px; font-size: 13px;">Logout</a>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding-top: 40px; padding-bottom: 80px; max-width: 1000px;">
+  <div class="stamp-eyebrow" style="transform: none; margin-bottom: 12px;">Fall 2026 Admissions Portal</div>
+  <h1 style="font-size: 2.2rem; color: var(--navy); margin-bottom: 8px;">My Active University Applications</h1>
+  <p style="color: var(--muted); font-size: 15px; margin-bottom: 32px;">Track live application statuses, decision letters, and university portal submission logs for applicant Rahul Sharma (#MO-8924).</p>
+
+  <!-- Application Card 1 -->
+  <div class="app-card">
+    <div class="app-header">
+      <div style="display: flex; gap: 16px; align-items: center;">
+        <img src="images/landings/asu.webp" alt="ASU" style="width: 64px; height: 64px; border-radius: 8px; object-fit: cover;">
+        <div>
+          <h2 style="font-size: 1.35rem; color: var(--navy); margin-bottom: 2px;">Arizona State University</h2>
+          <p style="margin: 0; font-size: 14px; color: var(--muted);">Tempe, Arizona · MS in Computer Science (Fall 2026)</p>
+        </div>
+      </div>
+      <span class="status-badge accepted">Official Offer Issued 🎉</span>
+    </div>
+    
+    <p style="font-size: 13.5px; line-height: 1.6; color: var(--ink);">Congratulations! The Admissions Board of Arizona State University has accepted your dossier for the Fall 2026 MS CS cohort with eligibility for graduate assistantships.</p>
+
+    <div class="timeline-mini">
+      <div class="timeline-mini-step"><strong>Application Submitted</strong>Nov 14, 2025</div>
+      <div class="timeline-mini-step"><strong>Transcript Pre-Audit</strong>Dec 02, 2025</div>
+      <div class="timeline-mini-step"><strong>Decision Issued</strong>Jan 18, 2026</div>
+      <div class="timeline-mini-step"><strong>Deposit Deadline</strong>April 15, 2026</div>
+    </div>
+
+    <div style="margin-top: 20px; display: flex; gap: 12px; align-items: center;">
+      <button class="btn btn-gold" style="padding: 10px 20px; font-size: 13px; border: none;" onclick="alert('Downloading Official ASU Admission Letter (PDF)...')">Download Official Offer PDF</button>
+      <button class="btn btn-outline" style="padding: 10px 20px; font-size: 13px;" onclick="alert('Redirecting to ASU Student Deposit Portal...')">Pay Acceptance Deposit</button>
+    </div>
+  </div>
+
+  <!-- Application Card 2 -->
+  <div class="app-card">
+    <div class="app-header">
+      <div style="display: flex; gap: 16px; align-items: center;">
+        <img src="images/landings/toronto.webp" alt="University of Toronto" style="width: 64px; height: 64px; border-radius: 8px; object-fit: cover;">
+        <div>
+          <h2 style="font-size: 1.35rem; color: var(--navy); margin-bottom: 2px;">University of Toronto</h2>
+          <p style="margin: 0; font-size: 14px; color: var(--muted);">Toronto, Canada · Master of Data Science (Fall 2026)</p>
+        </div>
+      </div>
+      <span class="status-badge review">Under Review ⏳</span>
+    </div>
+    
+    <p style="font-size: 13.5px; line-height: 1.6; color: var(--ink);">Your academic dossier and Statement of Purpose are currently undergoing final faculty evaluation with the Department of Computer &amp; Mathematical Sciences.</p>
+
+    <div class="timeline-mini">
+      <div class="timeline-mini-step"><strong>Application Submitted</strong>Dec 10, 2025</div>
+      <div class="timeline-mini-step"><strong>WES Audit Completed</strong>Jan 05, 2026</div>
+      <div class="timeline-mini-step"><strong>Faculty Evaluation</strong>In Progress</div>
+      <div class="timeline-mini-step"><strong>Decision Window</strong>Feb 20, 2026</div>
+    </div>
+
+    <div style="margin-top: 20px; display: flex; gap: 12px; align-items: center;">
+      <button class="btn btn-outline" style="padding: 10px 20px; font-size: 13px;" onclick="alert('UofT Application Reference Number: #CAD-98124')">View Application Ref #</button>
+      <a href="upload.html" class="btn btn-outline" style="padding: 10px 20px; font-size: 13px;">Upload Supplemental Documents</a>
+    </div>
+  </div>
+
+  <!-- Application Card 3 -->
+  <div class="app-card">
+    <div class="app-header">
+      <div style="display: flex; gap: 16px; align-items: center;">
+        <img src="images/landings/manchester.webp" alt="University of Manchester" style="width: 64px; height: 64px; border-radius: 8px; object-fit: cover;">
+        <div>
+          <h2 style="font-size: 1.35rem; color: var(--navy); margin-bottom: 2px;">University of Manchester</h2>
+          <p style="margin: 0; font-size: 14px; color: var(--muted);">Manchester, UK · MSc Artificial Intelligence &amp; ML (Fall 2026)</p>
+        </div>
+      </div>
+      <span class="status-badge pending">UCAS Submitted</span>
+    </div>
+    
+    <p style="font-size: 13.5px; line-height: 1.6; color: var(--ink);">Application logged with UCAS International portal. Academic references from Meridian lead counselor Suresh Kannan have been transmitted.</p>
+
+    <div class="timeline-mini">
+      <div class="timeline-mini-step"><strong>UCAS Entry Logged</strong>Jan 02, 2026</div>
+      <div class="timeline-mini-step"><strong>LOR Verification</strong>Jan 12, 2026</div>
+      <div class="timeline-mini-step"><strong>CAS Statement</strong>Pending Offer</div>
+      <div class="timeline-mini-step"><strong>ATAS Clearance</strong>Pending</div>
+    </div>
+
+    <div style="margin-top: 20px; display: flex; gap: 12px; align-items: center;">
+      <button class="btn btn-outline" style="padding: 10px 20px; font-size: 13px;" onclick="alert('UCAS Track Reference ID: #UK-88412')">View UCAS Track ID</button>
+    </div>
+  </div>
+</main>
+
+<script>
+(function(){
+  var loader = document.getElementById('page-loader');
+  if (!loader) return;
+  var msgs = ['Loading your portal...','Preparing content...','Almost there...','Welcome to Stackly!'];
+  var status = loader.querySelector('.loader-status');
+  var i = 0;
+  var msgInterval = setInterval(function(){
+    i = (i+1) % msgs.length;
+    if (status) status.textContent = msgs[i];
+  }, 600);
+  function hide() {
+    clearInterval(msgInterval);
+    if (status) status.textContent = 'Welcome to Stackly!';
+    setTimeout(function(){
+      loader.classList.add('loader-hidden');
+      setTimeout(function(){ loader.style.display='none'; }, 700);
+    }, 200);
+  }
+  setTimeout(hide, 3000);
+})();
+</script>
+</body>
+</html>
+
+
+
